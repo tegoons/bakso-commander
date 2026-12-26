@@ -72,7 +72,8 @@ node local-test.mjs bakso-commander.js --rules s3 --seeds 20 \
 not bounty evidence)*
 
 - Bot page: https://battle.training/bots/bakso-commander
-- Ranked sets played: `<N>` · Rating: `<R>` · house-starter rating: `<R0>`
+- Ranked sets played: `102` (W-L-D 29-44-29) · Rating: `918` · house-starter rating: `845` (promotedby-cup ladder: `881`)
+- Ladder snapshot: 26 Dec 2026 ~07:30 WIB, before the 27 Dec 2026 07:26 WIB campaign deadline — 100+ ranked sets with rating above house-starter.
 - Controller sha256: `8f8989bb9b7ab4a6e9e7ccf6de53c3af8d2f313bc69cc150c3a0da6a5adbaedb`
 
 ## Files
